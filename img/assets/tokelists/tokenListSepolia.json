@@ -1,0 +1,102 @@
+[
+    {
+        "ticker": "DBTC",
+        "img": "https://raw.githubusercontent.com/feralCode0x/feralcode0x.github.io/refs/heads/main/img/assets/iceLogo.jpg",
+        "name": "Dexert Bitcoin",
+        "address": "0xc6Ba645dCB5c8B62B82D0bEf8E8Ab7bdA0d87e61",
+        "decimals": 18
+    },
+        {
+        "ticker": "DXRT",
+        "img": "https://raw.githubusercontent.com/feralCode0x/feralcode0x.github.io/refs/heads/main/img/assets/dxrt.png",
+        "name": "DXRT Token",
+        "address": "0x95862176CA9A63A785A8AFC2116054367a97Fa09",
+        "decimals": 18
+    },
+        {
+        "ticker": "DBRRY",
+        "img": "https://raw.githubusercontent.com/feralCode0x/feralcode0x.github.io/refs/heads/main/img/assets/dbrry.jpg",
+        "name": "DBerry",
+        "address": "0xA09c35764fFcDd2f0BbFdB4E0170f5896c62fE9E",
+        "decimals": 18
+    },
+        {
+        "ticker": "WDBTC",
+        "img": "https://raw.githubusercontent.com/feralCode0x/feralcode0x.github.io/refs/heads/main/img/assets/wdbtc.jpg",
+        "name": "Wrapped DBTC",
+        "address": "0xCBF980E6c86fE773aaCE2785Aafa27b2eD861D6D",
+        "decimals": 18
+    },
+        {
+        "ticker": "WDXRT",
+        "img": "https://raw.githubusercontent.com/feralCode0x/feralcode0x.github.io/refs/heads/main/img/assets/wdxrt.jpg",
+        "name": "Wrapped DXRT",
+        "address": "0xb2f175b07A60409cbd5AA314d9a58c91e04D101F",
+        "decimals": 18
+    },
+
+    {
+        "ticker": "USDC",
+        "img": "https://cdn.moralis.io/eth/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.png",
+        "name": "USD Coin",
+        "address": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238",
+        "decimals": 6
+    },
+    {
+  "ticker": "ETH",
+  "img": "https://www.citypng.com/public/uploads/preview/ethereum-eth-round-logo-icon-png-701751694969815akblwl2552.png",
+  "name": "Ethereum",
+  "address": "0x0000000000000000000000000000000000000000",
+  "decimals": 18
+},
+    {
+        "ticker": "WETH",
+        "img": "https://www.citypng.com/public/uploads/preview/ethereum-eth-round-logo-icon-png-701751694969815akblwl2552.png",
+        "name": "Wrapped Ethereum",
+        "address": "0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9",
+        "decimals": 18
+    },
+ {
+        "ticker": "WETH",
+        "img": "https://www.citypng.com/public/uploads/preview/ethereum-eth-round-logo-icon-png-701751694969815akblwl2552.png",
+        "name": "Wrapped Ethereum",
+        "address": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14",
+        "decimals": 18
+    },
+    
+    {
+        "ticker": "DAI",
+        "img": "https://cdn.moralis.io/eth/0x6b175474e89094c44da98b954eedeac495271d0f.png",
+        "name": "Dai Stablecoin",
+        "address": "0x1AeFd7E66bD87e60106E504152660B55e200132d",
+        "decimals": 18
+    },
+    {
+        "ticker": "CLASS",
+        "img": "https://raw.githubusercontent.com/feralCode0x/classis/refs/heads/master/src/assets/classicLogo.png",
+        "name": "Classis Token",
+        "address": "0xc1B1C9C6ca85D5f329e0FD21Ffa68f7BF8c9c42E",
+        "decimals": 18
+    },
+    {
+        "ticker": "LINK",
+        "img": "https://cdn.moralis.io/eth/0x514910771af9ca656af840dff83e8264ecf986ca.png",
+        "name": "Chainlink",
+        "address": "0x779877A7B0D9E8603169DdbD7836e478b4624789",
+        "decimals": 18
+    },
+    {
+        "ticker": "STRB",
+        "img": "",
+        "name": "Strongbox",
+        "address": "0xB3949EeAAE58baF0C702EBc6a464ED710F30Af13",
+        "decimals": 18
+    },
+        {
+        "ticker": "WDBTC",
+        "img": "https://raw.githubusercontent.com/feralCode0x/dexert-app/refs/heads/master/src/assets/iceLogo.png",
+        "name": "Dexert Bitcoin",
+        "address": "0xd030140d8B52C532519c1970F1B6Dcfe1590BfdB",
+        "decimals": 18
+    }
+]

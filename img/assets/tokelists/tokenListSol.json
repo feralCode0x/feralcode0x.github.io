@@ -1,0 +1,51 @@
+[
+  {
+    "ticker": "SOL",
+    "img": "https://assets.coingecko.com/coins/images/4128/large/solana.png",
+    "name": "Solana",
+    "address": "11111111111111111111111111111111",
+    "decimals": 9
+  },
+  {
+    "ticker": "WSOL",
+    "img": "https://assets.coingecko.com/coins/images/2128/large/wrapped_solana.png",
+    "name": "Wrapped Solana",
+    "address": "So11111111111111111111111111111111111111112",
+    "decimals": 9
+  },
+  {
+    "ticker": "USDC",
+    "img": "https://assets.coingecko.com/coins/images/6319/large/usdc.png",
+    "name": "USD Coin",
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "decimals": 6
+  },
+  {
+    "ticker": "USDT",
+    "img": "https://assets.coingecko.com/coins/images/325/large/Tether.png",
+    "name": "Tether USD",
+    "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "decimals": 6
+  },
+  {
+    "ticker": "EURC",
+    "img": "https://assets.bit2me.com/crypto-icons/v8/svg/eurc-circle-solid-default.svg",
+    "name": "EURC",
+    "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+    "decimals": 6
+  },
+  {
+    "ticker": "BONK",
+    "img": "https://assets.coingecko.com/coins/images/28600/large/bonk.jpg",
+    "name": "Bonk",
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "decimals": 5
+  },
+  {
+    "ticker": "POPCAT",
+    "img": "https://s2.coinmarketcap.com/static/img/coins/64x64/27022.png",
+    "name": "Popcat",
+    "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+    "decimals": 9
+  }
+]

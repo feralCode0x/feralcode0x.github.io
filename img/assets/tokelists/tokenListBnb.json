@@ -1,0 +1,51 @@
+[
+  {
+    "ticker": "BNB",
+    "img": "https://assets.coingecko.com/coins/images/825/large/bnb-icon2_2x.png",
+    "name": "Binance Coin",
+    "address": "0x0000000000000000000000000000000000000000",
+    "decimals": 18
+  },
+  {
+    "ticker": "WBNB",
+    "img": "https://assets.coingecko.com/coins/images/12591/large/binance-coin-logo.png",
+    "name": "Wrapped BNB",
+    "address": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "decimals": 18
+  },
+  {
+    "ticker": "BUSD",
+    "img": "https://assets.coingecko.com/coins/images/9576/large/BUSD.png",
+    "name": "Binance USD",
+    "address": "0xeD24FC36d5Ee211Ea25A80239Fb8C4Cfd80f12Ee",
+    "decimals": 18
+  },
+  {
+    "ticker": "USDT",
+    "img": "https://assets.coingecko.com/coins/images/325/large/Tether.png",
+    "name": "Tether USD",
+    "address": "0x337610d27c682e347c9cd6064b3b577c66d4d5d7",
+    "decimals": 18
+  },
+  {
+    "ticker": "USDC",
+    "img": "https://assets.coingecko.com/coins/images/6319/large/usdc.png",
+    "name": "USD Coin",
+    "address": "0xC926B3931267Fd122D0F84B517C6ee635001b555",
+    "decimals": 18
+  },
+  {
+    "ticker": "CAKE",
+    "img": "https://assets.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_.png",
+    "name": "PancakeSwap Token",
+    "address": "0x713d8754191769ac15E74f1E380Dcc369604F875",
+    "decimals": 18
+  },
+  {
+    "ticker": "LINK",
+    "img": "https://cdn.moralis.io/eth/0x514910771af9ca656af840dff83e8264ecf986ca.png",
+    "name": "Chainlink",
+    "address": "0x84b9B910527Ad5C03A9Ca831909E21e236EA7b06",
+    "decimals": 18
+  }
+]
